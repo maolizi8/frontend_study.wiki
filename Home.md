@@ -5,11 +5,11 @@ Welcome to the examples wiki!
 1. 行内元素： line-height
 2. 利用display：table-ceil
 
-    #parent {display: table;}
-    #child {
-    display: table-cell;
-    vertical-align: middle;
-    }
+>     #parent {display: table;}
+>     #child {
+>     display: table-cell;
+>     vertical-align: middle;
+>     }
 
 3. 利用position：absolute
 
