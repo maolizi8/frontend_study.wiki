@@ -12,6 +12,7 @@ Welcome to the examples wiki!
     }
 
 3. 利用position：absolute
+
     #parent {position: relative;}
     #child {
     position: absolute;
@@ -23,6 +24,7 @@ Welcome to the examples wiki!
     }
 
 4.利用position：absolute
+
     #parent {position: relative;}
     #child {
     position: absolute;
